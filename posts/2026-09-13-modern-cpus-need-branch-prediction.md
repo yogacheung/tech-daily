@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-09-13
 - **Category:** Cryptography & Hardware
-- **Source Document:** [`ref/Modern CPUs Need Branch Prediction.docx`](../ref/Modern%20CPUs%20Need%20Branch%20Prediction.docx)
-
-Modern CPUs Need Branch Prediction
 
 And Why It Causes Security Vulnerabilities Like Spectre
 

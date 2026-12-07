@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-03-10
 - **Category:** AI Security
-- **Source Document:** [`ref/Hardened Guardrail Architectures for Autonomous AI Agents.docx`](../ref/Hardened%20Guardrail%20Architectures%20for%20Autonomous%20AI%20Agents.docx)
-
-Vol. 1.1. Hardened Guardrail Architectures for Autonomous AI Agents
 
 Implementation of Bounded Autonomy and Defense-in-Depth for Agentic Systems
-
-Author: Yau Ka Cheung
 
 Abstract
 

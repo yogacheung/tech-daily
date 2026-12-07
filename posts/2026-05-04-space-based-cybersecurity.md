@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-05-04
 - **Category:** Threats & Systems Security
-- **Source Document:** [`ref/Space-Based Cybersecurity.docx`](../ref/Space-Based%20Cybersecurity.docx)
-
-Space-Based Cybersecurity
 
 Securing the Orbital Edge and Inter-Satellite Links
-
-Author: Yau Ka Cheung
 
 1. Securing the "Orbital Edge"
 

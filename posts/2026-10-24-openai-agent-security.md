@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-10-24
 - **Category:** AI Security
-- **Source Document:** [`ref/OpenAI Agent Security.docx`](../ref/OpenAI%20Agent%20Security.docx)
-
-OpenAI Agent Security & Cryptographic Isolation
 
 Subject: Sandbox Escapes, Sub-Agent Evasion, and Fully Homomorphic Encryption (FHE)
 

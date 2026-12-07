@@ -3,7 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-11-17
 - **Category:** Cryptography & Hardware
-- **Source Document:** [`ref/Acoustic Side-Channel Attack.docx`](../ref/Acoustic%20Side-Channel%20Attack.docx)
 
 An Acoustic Side-Channel Attack is a security threat where artificial intelligence and machine learning models analyze the sound of keystrokes to reconstruct text typed on a keyboard. Because traditional malware or screen-viewing tools are unnecessary, this technique can quietly capture sensitive information such as passwords, personal messages, and credit card numbers.
 

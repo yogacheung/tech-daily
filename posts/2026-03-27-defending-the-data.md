@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-03-27
 - **Category:** CS Foundations & Policy
-- **Source Document:** [`ref/Defending the Data.docx`](../ref/Defending%20the%20Data.docx)
-
-Defending the Data: Federated Learning & Privacy
 
 Privacy-Preserving AI: Moving the Code, Not the Data
-
-Author: Professor of Cybersecurity
 
 1. The Big Read: The End of the Data Lake
 

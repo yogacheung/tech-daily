@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-04-19
 - **Category:** Cryptography & Hardware
-- **Source Document:** [`ref/Quantum-Safe VPNs.docx`](../ref/Quantum-Safe%20VPNs.docx)
-
-Quantum-Safe VPNs PQC over WireGuard
 
 Future-Proofing the Tunnel: Post-Quantum Cryptography in WireGuard
-
-Author: Yau Ka Cheung
 
 1. The "Harvest Now, Decrypt Later" Mandate
 

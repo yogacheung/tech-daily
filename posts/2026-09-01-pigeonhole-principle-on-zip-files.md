@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-09-01
 - **Category:** CS Foundations & Policy
-- **Source Document:** [`ref/Pigeonhole Principle on ZIP files.docx`](../ref/Pigeonhole%20Principle%20on%20ZIP%20files.docx)
-
-Pigeonhole Principle on ZIP files
 
 1. What is the Pigeonhole Principle?
 

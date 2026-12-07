@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-04-26
 - **Category:** Threats & Systems Security
-- **Source Document:** [`ref/Bio-Organic Cyber-Resilience.docx`](../ref/Bio-Organic%20Cyber-Resilience.docx)
-
-Bio-Organic Cyber-Resilience (BOCR)
 
 Epigenetic Cryptography and Homeostatic Defense Mechanisms
-
-Author: Yau Ka Cheung
 
 1. The Bio-Organic Shift in Cyber Defense
 

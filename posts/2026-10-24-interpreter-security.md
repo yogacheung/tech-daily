@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-10-24
 - **Category:** Threats & Systems Security
-- **Source Document:** [`ref/Interpreter Security.docx`](../ref/Interpreter%20Security.docx)
-
-Interpreter Security & AI-Driven Fuzzing
 
 Memory Corruption in Managed Runtimes and Sandbox Hardening
 

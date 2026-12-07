@@ -3,7 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-09-09
 - **Category:** Threats & Systems Security
-- **Source Document:** [`ref/Gamers Nexus-LG smart TVs.docx`](../ref/Gamers%20Nexus-LG%20smart%20TVs.docx)
 
 Gamers Nexus, in collaboration with Level1Techs and independent cybersecurity researchers, released a 135-minute investigative report detailing data-tracking practices and security vulnerabilities in LG smart TVs (including retail OLED models like the G5 running webOS).
 

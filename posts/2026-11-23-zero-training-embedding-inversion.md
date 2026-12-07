@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-11-23
 - **Category:** AI Security
-- **Source Document:** [`ref/Zero-Training Embedding Inversion.docx`](../ref/Zero-Training%20Embedding%20Inversion.docx)
-
-Zero-Training Embedding Inversion & Concept-Aware Differential Privacy Defenses
 
 In Retrieval-Augmented Generation (RAG) and Embedding-as-a-Service (EaaS) architectures, enterprises have historically treated dense vector embeddings as a safe, one-way abstraction of raw text. However, recent breakthroughs in Zero-Training Embedding Inversion have invalidated that assumption, proving that leaked or intercepted vectors can be reconstructed into verbatim text without prior access to the victim’s training data or encoder weights.
 

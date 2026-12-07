@@ -5,7 +5,7 @@
 **Date:** Sunday, December 6, 2026  
 **Topics:** Post-Quantum Cryptography (PQC), Autonomous AI Cyberattacks (ARTEX), Critical Infrastructure Isolation, Enterprise AI Agent Governance
 
-> **Series Context:** Continuing the technical briefing archive in [`/ref`](../ref/) (29 briefings from Feb–Nov 2026), today's briefing connects four major AI and cybersecurity developments from December 4–6, 2026 directly to our core security curriculum: crypto-agility, agentic defense-in-depth, and blast-radius containment.
+> **Series Context:** Today's briefing connects four major AI and cybersecurity developments from December 4–6, 2026 directly to our core security curriculum: crypto-agility, agentic defense-in-depth, and blast-radius containment.
 
 ---
 
@@ -17,8 +17,8 @@ On December 5, 2026, [OpenAI](https://openai.com/index/joint-statement-recent-ad
 - **Accelerated migration timeline:** Following the U.S. National Security Agency's (NSA) December 2 warning urging immediate transition to PQC, both Anthropic and OpenAI announced they are aggressively moving up their own PQC migrations from several years out to the **first half of 2027**, with critical internal systems completing migration even earlier.
 - **Policy tension:** On December 6, [Reuters](https://www.fidelity.com/news/article/company-news/202612061502RTRSNEWSCOMBINED_KBN3XB0LH-OUSBS_1) and [DIGITIMES](https://www.digitimes.com/news/a20261207VL201/anthropic-openai-google-government-2027.html) reported that the NSA is weighing tighter restrictions on AI-powered cryptographic research following pauses at OpenAI, Anthropic, and Google—raising a classic dual-use debate between responsible disclosure and open academic cryptanalysis.
 
-**Connection to `/ref` Archive:**  
-This development validates the core thesis of our earlier briefings, [*Quantum-Safe VPNs: PQC over WireGuard*](../archive/2026-04-19-quantum-safe-vpns.md) and [*The Turing Laureates and the Quantum Bedrock*](../archive/2026-04-03-the-turing-laureates-the-quantum-bedrock.md). Historically, PQC migration was framed primarily around "Q-Day" and *Harvest Now, Decrypt Later* (HNDL) quantum threats. Today's lesson for students is sharper: **classical cryptography can also be eroded by classical AI-assisted mathematical discovery long before large-scale fault-tolerant quantum computers arrive.**
+**Curriculum Connection:**  
+This development validates the core thesis of our earlier briefings, [*Quantum-Safe VPNs: PQC over WireGuard*](./2026-04-19-quantum-safe-vpns.md) and [*The Turing Laureates and the Quantum Bedrock*](./2026-04-03-the-turing-laureates-the-quantum-bedrock.md). Historically, PQC migration was framed primarily around "Q-Day" and *Harvest Now, Decrypt Later* (HNDL) quantum threats. Today's lesson for students is sharper: **classical cryptography can also be eroded by classical AI-assisted mathematical discovery long before large-scale fault-tolerant quantum computers arrive.**
 
 ---
 
@@ -40,8 +40,8 @@ In December 2026, the FBI issued Public Service Announcement **`I-120526-PSA`** 
 2. **Preserve forensic registration metadata:** Disconnect compromised applications rather than immediately deleting app registrations, which destroys permission and configuration trails needed by incident responders.
 3. **Architecturally bar untrusted-data-triggered actions:** Internal AI tools that ingest untrusted external inputs (emails, vendor invoices, customer tickets) must be architecturally prevented from initiating payments, modifying records, or changing settings without explicit human validation.
 
-**Connection to `/ref` Archive:**  
-In March 2026, our briefing [*The Agentic Offensive — AI-Driven Pentesting*](../archive/2026-03-16-the-agentic-offensive.md) predicted that LAM/LLM autonomous red-teaming swarms would collapse exploitation timelines and end the era of point-in-time annual audits. Combined with [*Hardened Guardrail Architectures for Autonomous AI Agents*](../archive/2026-03-10-hardened-guardrail-architectures-for-autonomous-ai-agents.md), [*The OWASP Agentic Top 10 (2026)*](../archive/2026-03-27-the-owasp-agentic-top-10.md), and [*Model Context Protocol (MCP) Supply Chain Compromise*](../archive/2026-11-26-model-context-protocol.md), ARTEX is the real-world operationalization of that exact threat model.
+**Curriculum Connection:**  
+In March 2026, our briefing [*The Agentic Offensive — AI-Driven Pentesting*](./2026-03-16-the-agentic-offensive.md) predicted that LAM/LLM autonomous red-teaming swarms would collapse exploitation timelines and end the era of point-in-time annual audits. Combined with [*Hardened Guardrail Architectures for Autonomous AI Agents*](./2026-03-10-hardened-guardrail-architectures-for-autonomous-ai-agents.md), [*The OWASP Agentic Top 10 (2026)*](./2026-03-27-the-owasp-agentic-top-10.md), and [*Model Context Protocol (MCP) Supply Chain Compromise*](./2026-11-26-model-context-protocol.md), ARTEX is the real-world operationalization of that exact threat model.
 
 ---
 
@@ -57,7 +57,7 @@ South Africa's state-owned logistics operator **Transnet Port Terminals (TPT)** 
 Wrapping up its November 30 – December 4 conference in Las Vegas, AWS unveiled three notable agentic infrastructure building blocks ([InfoQ](https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/), [Logistics Viewpoints](https://logisticsviewpoints.com/2026/12/05/aws-is-rebuilding-enterprise-computing-for-ai-agents-supply-chain-software-is-next/)):
 
 - **AWS Context:** A graph-based enterprise knowledge service providing structured business context to autonomous agents.
-- **AWS Greenlight:** A governance layer using **automated reasoning** to formally constrain agent behavior—directly echoing the formal verification principles in our [*Hardened Guardrail Architectures*](../archive/2026-03-10-hardened-guardrail-architectures-for-autonomous-ai-agents.md) briefing.
+- **AWS Greenlight:** A governance layer using **automated reasoning** to formally constrain agent behavior—directly echoing the formal verification principles in our [*Hardened Guardrail Architectures*](./2026-03-10-hardened-guardrail-architectures-for-autonomous-ai-agents.md) briefing.
 - **Amazon Ergo:** A 1.1-trillion-parameter open-weight foundation model built for software engineering workloads.
 
 ---
@@ -105,4 +105,4 @@ For our students at East Texas A&M University, the takeaway is straightforward: 
 - Nation Thailand — [FBI urges two steps to contain AI attacks seen since October](https://www.nationthailand.com/news/world/40074348) (Dec 6, 2026)
 - Daily Maverick / Reuters — [South Africa's Transnet declares force majeure after cybersecurity incident](https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/) (Dec 6, 2026)
 - InfoQ — [AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights](https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/) (Dec 6, 2026)
-- Related `/ref` Archive Briefings: [Quantum-Safe VPNs](../archive/2026-04-19-quantum-safe-vpns.md) · [The Agentic Offensive](../archive/2026-03-16-the-agentic-offensive.md) · [Hardened Guardrail Architectures](../archive/2026-03-10-hardened-guardrail-architectures-for-autonomous-ai-agents.md) · [Model Context Protocol (MCP)](../archive/2026-11-26-model-context-protocol.md)
+- Related Briefings: [Quantum-Safe VPNs](./2026-04-19-quantum-safe-vpns.md) · [The Agentic Offensive](./2026-03-16-the-agentic-offensive.md) · [Hardened Guardrail Architectures](./2026-03-10-hardened-guardrail-architectures-for-autonomous-ai-agents.md) · [Model Context Protocol (MCP)](./2026-11-26-model-context-protocol.md)

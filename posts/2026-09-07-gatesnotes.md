@@ -3,7 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-09-07
 - **Category:** CS Foundations & Policy
-- **Source Document:** [`ref/GatesNotes.docx`](../ref/GatesNotes.docx)
 
 Bill Gates published a detailed 6,000-word essay on GatesNotes titled "The Turbulent AI Era Has Arrived, and the Choices We Make Now Are Critical." In this writing, Gates takes a noticeably more cautious, sobering tone compared to his historically optimistic outlooks.
 

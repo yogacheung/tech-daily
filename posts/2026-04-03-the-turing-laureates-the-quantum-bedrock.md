@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-04-03
 - **Category:** Cryptography & Hardware
-- **Source Document:** [`ref/The Turing Laureates & the Quantum Bedrock.docx`](../ref/The%20Turing%20Laureates%20&%20the%20Quantum%20Bedrock.docx)
-
-The Turing Laureates and the Quantum Bedrock
 
 The 2026 Turing Award: The BB84 Protocol
-
-Author: Yau Ka Cheung
 
 1. 2026 Turing Award Recognition
 

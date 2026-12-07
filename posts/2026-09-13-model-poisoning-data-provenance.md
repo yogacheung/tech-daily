@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-09-13
 - **Category:** AI Security
-- **Source Document:** [`ref/Model Poisoning & Data Provenance.docx`](../ref/Model%20Poisoning%20&%20Data%20Provenance.docx)
-
-Model Poisoning & Data Provenance:
 
 The Hidden Attack Surface of Open-Source Models
 

@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-11-09
 - **Category:** Threats & Systems Security
-- **Source Document:** [`ref/The BADBOX.docx`](../ref/The%20BADBOX.docx)
-
-The BADBOX & BADBOX 2.0 Supply Chain Botnet
 
 1. Overview & Context
 

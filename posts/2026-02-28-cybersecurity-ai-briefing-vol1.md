@@ -3,13 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-02-28
 - **Category:** CS Foundations & Policy
-- **Source Document:** [`ref/Cybersecurity_AI_Briefing_Vol1.docx`](../ref/Cybersecurity_AI_Briefing_Vol1.docx)
-
-## Cybersecurity Briefing: AI and Modern Threat Landscapes
-
-Author: Professor of Cybersecurity
-
-Date: February 28, 2026
 
 Subject: Weekly Post Series and Technical Deep-Dive
 
@@ -25,8 +18,6 @@ The Friday Firewall is a recurring briefing designed to analyze the intersection
 | Professor’s POV | Analytical commentary on the week’s industry developments. |
 
 ## Volume 1: The Autonomy Trap & Quantum Panic
-
-Date: February 28, 2026
 
 ### 1. The Big Read: Agentic AI and the Digital Assembly Line
 

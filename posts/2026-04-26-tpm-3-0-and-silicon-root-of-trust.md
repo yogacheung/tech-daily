@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-04-26
 - **Category:** Cryptography & Hardware
-- **Source Document:** [`ref/TPM 3.0 and Silicon Root of Trust.docx`](../ref/TPM%203.0%20and%20Silicon%20Root%20of%20Trust.docx)
-
-Hardware-Level Security: TPM 3.0 and Silicon Root of Trust
 
 Anchoring Trust in Silicon: The Final Frontier of Defense
-
-Author: Yau Ka Cheung
 
 1. The Big Read: Moving the Perimeter to the Transistor
 

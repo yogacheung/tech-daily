@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-10-24
 - **Category:** AI Security
-- **Source Document:** [`ref/Google Cloud AI Security Framework.docx`](../ref/Google%20Cloud%20AI%20Security%20Framework.docx)
-
-Google Cloud AI Security Framework
 
 Subject: Governing the Agentic Web, Agent Gateways, and Model Armor
 

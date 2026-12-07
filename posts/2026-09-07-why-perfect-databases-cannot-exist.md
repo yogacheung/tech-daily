@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-09-07
 - **Category:** CS Foundations & Policy
-- **Source Document:** [`ref/Why "Perfect" Databases Cannot Exist.docx`](../ref/Why%20"Perfect"%20Databases%20Cannot%20Exist.docx)
-
-The CAP Theorem & Why "Perfect" Databases Cannot Exist
 
 The Principle: Formulated by Eric Brewer in 2000 and proven mathematically in 2002, the CAP Theorem states that any distributed data store can simultaneously provide at most two out of three fundamental guarantees:
 

@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-03-16
 - **Category:** AI Security
-- **Source Document:** [`ref/The Agentic Offensive.docx`](../ref/The%20Agentic%20Offensive.docx)
-
-The Agentic Offensive — AI-Driven Pentesting
 
 From Scanners to Strategy: The Era of the "Auto-Red-Teamer"
-
-Author: Yau Ka Cheung
 
 1. The Big Read: The Transition from LLM to LAM
 

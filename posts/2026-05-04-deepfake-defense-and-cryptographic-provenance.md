@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-05-04
 - **Category:** AI Security
-- **Source Document:** [`ref/Deepfake Defense and Cryptographic Provenance.docx`](../ref/Deepfake%20Defense%20and%20Cryptographic%20Provenance.docx)
-
-Deepfake Defense and Cryptographic Provenance
 
 Moving Beyond Detection to Immutable Provenance
-
-Author: Yau Ka Cheung
 
 1. The Post-Detection Era
 

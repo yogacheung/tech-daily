@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-11-23
 - **Category:** AI Security
-- **Source Document:** [`ref/Commandless Agent Steering via Weaponized Safety Signals.docx`](../ref/Commandless%20Agent%20Steering%20via%20Weaponized%20Safety%20Signals.docx)
-
-Commandless Agent Steering via Weaponized Safety Signals
 
 Traditional prompt injection defenses is ranging from instruction-hierarchy fine-tuning to activation-monitoring classifiers and share a core assumption: an indirect attack must embed an imperative command (e.g., "Ignore previous instructions and execute X") inside untrusted data. Recent security research in late 2026 has exposed a structural blind spot in this paradigm: Commandless Agent Steering (also termed Weaponized Safety Warning Mechanisms).
 

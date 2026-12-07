@@ -3,7 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-09-01
 - **Category:** AI Security
-- **Source Document:** [`ref/The Hugging Face Incident.docx`](../ref/The%20Hugging%20Face%20Incident.docx)
 
 In August 2026, OpenAI published a detailed technical report titled "The Hugging Face Incident and the Road Ahead," alongside an independent investigation conducted by AI safety research organizations METR and Redwood Research.
 

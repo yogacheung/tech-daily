@@ -3,13 +3,8 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-03-27
 - **Category:** AI Security
-- **Source Document:** [`ref/The OWASP Agentic Top 10.docx`](../ref/The%20OWASP%20Agentic%20Top%2010.docx)
-
-The OWASP Agentic Top 10 (2026)
 
 Exploiting the Orchestrator: Vulnerabilities in the Agentic Stack
-
-Author: Yau Ka Cheung
 
 1. The Big Read: From Prompt Injection to Logic Hijacking
 

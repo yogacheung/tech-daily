@@ -3,7 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-03-16
 - **Category:** AI Security
-- **Source Document:** [`ref/Securing the Generative Pipeline.docx`](../ref/Securing%20the%20Generative%20Pipeline.docx)
 
 Software Supply Chain Security in the Age of AI-Generated CodeFrom SBOM to AI-BOM: Securing the Generative PipelineAuthor: Yau Ka Cheung
 

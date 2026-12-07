@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-11-26
 - **Category:** AI Security
-- **Source Document:** [`ref/Model Context Protocol.docx`](../ref/Model%20Context%20Protocol.docx)
-
-Model Context Protocol (MCP) Supply Chain Compromise & Confused-Deputy Tool Poisoning
 
 As autonomous coding assistants and enterprise AI agents standardize on the Model Context Protocol (MCP) to connect language models with local filesystems, Git repositories, and cloud APIs, the tool integration layer itself has become a primary attack surface. Throughout 2026, highlighted by real-world incidents such as the Anthropic Git MCP exploit chain, the Sandworm_Mode npm typosquatting campaign, and the ClawHavoc skill registry compromise. Security researchers have documented how MCP Supply Chain Compromises and Tool-Description Poisoning bypass traditional sandboxing and network monitoring.
 

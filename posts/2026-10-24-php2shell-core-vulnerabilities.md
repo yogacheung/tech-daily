@@ -3,9 +3,6 @@
 - **Author:** Yau Ka Cheung, M.S., Instructor, East Texas A&M University
 - **Date:** 2026-10-24
 - **Category:** Threats & Systems Security
-- **Source Document:** [`ref/PHP2Shell Core Vulnerabilities.docx`](../ref/PHP2Shell%20Core%20Vulnerabilities.docx)
-
-PHP2Shell Core Vulnerabilities
 
 CVE-2026-109618, CVE-2026-109619, and RCE Mechanics
 
