@@ -8,8 +8,8 @@ Daily AI and cybersecurity teaching briefings connecting breaking security devel
 
 ## Latest Daily Teaching Post
 
-- **[2026-12-06 — AI-Discovered Cryptographic Weaknesses, FBI ARTEX Autonomous Attacks, Transnet Force Majeure & AWS re:Invent 2026](posts/2026-12-06-daily-ai-cybersecurity-briefing.md)**  
-  Covers OpenAI & Anthropic's joint Dec 5 statement accelerating PQC migration to H1 2027, FBI alert `I-120526-PSA` on the ARTEX autonomous AI attack framework (<3 hours to privileged access), Transnet Port Terminals' force majeure & Durban Gateway blast-radius isolation, AWS re:Invent 2026 agent governance (`AWS Context`, `AWS Greenlight`, `Amazon Ergo`), hybrid PQC lab math, and classroom discussion questions.
+- **[2026-12-14 — Vite AI-Credential Backdoor (CVE-2026-140097), PFN Developer Breach, UK Sanctions on FSB Centre 16, Mitel & ShadowWraith Threats & G20 AI Governance](posts/2026-12-14-daily-ai-cybersecurity-briefing.md)**  
+  Covers active exploitation of Vite `CVE-2026-140097` (CISA KEV due Dec 14) harvesting Claude Code, Codex, Gemini CLI, and Antigravity tokens, Preferred Networks' developer-account breach, UK sanctions on Russia's FSB Centre 16 for energy-sector attacks, Mitel's MiCollab hardening script, Turla's in-memory `ShadowWraith` backdoor, G20/export-control updates, and developer-workstation hardening labs.
 
 ## Repository Structure
 
@@ -21,6 +21,14 @@ Daily AI and cybersecurity teaching briefings connecting breaking security devel
 
 | Date | Category | Briefing |
 | --- | --- | --- |
+| 2026-12-14 | Daily Briefing | [Vite AI-Credential Backdoor (CVE-2026-140097), PFN Developer Breach, UK Sanctions on FSB Centre 16, Mitel & ShadowWraith Threats & G20 AI Governance](posts/2026-12-14-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-13 | Daily Briefing | [81-Server AI Blitz on U.S. Gov Networks, \$2B H.R. 1520 AI-Crypto Funding, Open-Source Disclosure Gap, Dec 13 KEV Deadlines & GPT-6.3 Astra Benchmarks](posts/2026-12-13-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-12 | Daily Briefing | [White House NSPM-19 AI Cyber Directive, 17-State AI Cyberattacks, ARTEX Post-Patch Machine-Key Persistence, GitHub 4,300-Repo IDE Breach & Embodied AI Safety](posts/2026-12-12-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-11 | Daily Briefing | [Out-of-Band IIS Zero-Day (CVE-2026-105519), CISA Edge/CI-CD KEV Wave, Reported U.S. Cyber Command Breach, Chaos Ransomware Takedown & AI "Soft Nationalization"](posts/2026-12-11-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-10 | Daily Briefing | [F5 BIG-IP & AI Guardrails Exploited Zero-Days (CVE-2026-145717, CVE-2026-144435), NemesIIS Mass Exploitation, Greece AI-Assisted Cyberattack & The AI "Find-to-Fix" Gap](posts/2026-12-10-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-09 | Daily Briefing | [Microsoft 1,541-CVE Patch Tuesday, iis2bleed (CVE-2026-145705), Azure APIM Zero-Day (CVE-2026-139934), Global OT Water Hacks & White House AI Roundtable](posts/2026-12-09-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-08 | Daily Briefing | [HashiCorp CI/CD Bot Compromise (HCSEC-2026-64), Adaptive GitHub Actions Evasion, Microsoft Frontier AI Law Proposal & SAP Patch Day (CVSS 10.0)](posts/2026-12-08-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-07 | Daily Briefing | [Microsoft Exchange Zero-Day (CVE-2026-145693), TeamViewer CVSS 10.0 RCE (CVE-2026-125690), ARTEX Forensics & Federal Frontier AI Governance](posts/2026-12-07-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-06 | Daily Briefing | [AI-Discovered Cryptographic Weaknesses, FBI ARTEX Autonomous Attacks, Transnet Force Majeure & AWS re:Invent 2026](posts/2026-12-06-daily-ai-cybersecurity-briefing.md) |
 | 2026-11-26 | AI Security | [Model Context Protocol (MCP) Supply Chain Compromise & Confused-Deputy Tool Poisoning](posts/2026-11-26-model-context-protocol.md) |
 | 2026-11-23 | AI Security | [Zero-Training Embedding Inversion & Concept-Aware Differential Privacy Defenses](posts/2026-11-23-zero-training-embedding-inversion.md) |
