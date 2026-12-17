@@ -8,8 +8,8 @@ Daily AI and cybersecurity teaching briefings connecting breaking security devel
 
 ## Latest Daily Teaching Post
 
-- **[2026-12-14 — Vite AI-Credential Backdoor (CVE-2026-140097), PFN Developer Breach, UK Sanctions on FSB Centre 16, Mitel & ShadowWraith Threats & G20 AI Governance](posts/2026-12-14-daily-ai-cybersecurity-briefing.md)**  
-  Covers active exploitation of Vite `CVE-2026-140097` (CISA KEV due Dec 14) harvesting Claude Code, Codex, Gemini CLI, and Antigravity tokens, Preferred Networks' developer-account breach, UK sanctions on Russia's FSB Centre 16 for energy-sector attacks, Mitel's MiCollab hardening script, Turla's in-memory `ShadowWraith` backdoor, G20/export-control updates, and developer-workstation hardening labs.
+- **[2026-12-16 — Oracle 797-Flaw CSPU & Oracle24Shell (CVE-2026-127507), CVSS 10.0 SAP NetWeaver SAML Forgery, CISA KEV VMware vCenter & OnlyOffice Zero-Days, U.S. Insurer Wave & AI Slopsquatting](posts/2026-12-16-daily-ai-cybersecurity-briefing.md)**  
+  Covers Oracle's December 2026 CSPU and the 24-year-old `Oracle24Shell` (`CVE-2026-127507`) integer underflow, active exploitation of CVSS 10.0 SAP NetWeaver SAML forgery, CISA KEV additions for VMware vCenter (`CVE-2026-123903`) and OnlyOffice Workspace (`CVE-2026-142119`, due Dec 18), cyberattacks on MetLife, Athene, and Allstate, 10,000-endpoint AI command/slopsquatting telemetry, and integer-underflow/default-key defense labs.
 
 ## Repository Structure
 
@@ -21,6 +21,8 @@ Daily AI and cybersecurity teaching briefings connecting breaking security devel
 
 | Date | Category | Briefing |
 | --- | --- | --- |
+| 2026-12-16 | Daily Briefing | [Oracle 797-Flaw CSPU & Oracle24Shell (CVE-2026-127507), CVSS 10.0 SAP NetWeaver SAML Forgery, CISA KEV VMware vCenter & OnlyOffice Zero-Days, U.S. Insurer Wave & AI Slopsquatting](posts/2026-12-16-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-15 | Daily Briefing | [Suspected AI Agent Exploits Citrix NetScaler, Tracebit Retro-Game AI Deception Traps, Europol Akira Takedown, Woolworths Twin Breaches & House AI Cyber Readiness](posts/2026-12-15-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-14 | Daily Briefing | [Vite AI-Credential Backdoor (CVE-2026-140097), PFN Developer Breach, UK Sanctions on FSB Centre 16, Mitel & ShadowWraith Threats & G20 AI Governance](posts/2026-12-14-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-13 | Daily Briefing | [81-Server AI Blitz on U.S. Gov Networks, \$2B H.R. 1520 AI-Crypto Funding, Open-Source Disclosure Gap, Dec 13 KEV Deadlines & GPT-6.3 Astra Benchmarks](posts/2026-12-13-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-12 | Daily Briefing | [White House NSPM-19 AI Cyber Directive, 17-State AI Cyberattacks, ARTEX Post-Patch Machine-Key Persistence, GitHub 4,300-Repo IDE Breach & Embodied AI Safety](posts/2026-12-12-daily-ai-cybersecurity-briefing.md) |
