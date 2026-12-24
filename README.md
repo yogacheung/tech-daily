@@ -8,8 +8,8 @@ Daily AI and cybersecurity teaching briefings connecting breaking security devel
 
 ## Latest Daily Teaching Post
 
-- **[2026-12-16 — Oracle 797-Flaw CSPU & Oracle24Shell (CVE-2026-127507), CVSS 10.0 SAP NetWeaver SAML Forgery, CISA KEV VMware vCenter & OnlyOffice Zero-Days, U.S. Insurer Wave & AI Slopsquatting](posts/2026-12-16-daily-ai-cybersecurity-briefing.md)**  
-  Covers Oracle's December 2026 CSPU and the 24-year-old `Oracle24Shell` (`CVE-2026-127507`) integer underflow, active exploitation of CVSS 10.0 SAP NetWeaver SAML forgery, CISA KEV additions for VMware vCenter (`CVE-2026-123903`) and OnlyOffice Workspace (`CVE-2026-142119`, due Dec 18), cyberattacks on MetLife, Athene, and Allstate, 10,000-endpoint AI command/slopsquatting telemetry, and integer-underflow/default-key defense labs.
+- **[2026-12-23 — Protocol-Level DNSSEC Forgery Flaw (BIND/Unbound/PowerDNS/Knot), ServiceNow AI Platform KEV (CVE-2026-138442), Trellix HX Zero-Days, Voya Breach & Meta Muse Network](posts/2026-12-23-daily-ai-cybersecurity-briefing.md)**  
+  Covers formal verification revealing protocol-level DNSSEC forgery across BIND 9, PowerDNS, Knot Resolver, and Unbound, CISA's Dec 25 KEV deadline for ServiceNow AI Platform `CVE-2026-138442` and Apple `CVE-2026-145459`, ENISA's Trellix HX zero-day KEV additions, Voya Financial's portal breach (6,356 Texans), AdvancedMD's 65,000-practitioner outage, Meta's Muse Network, and formal-protocol verification labs.
 
 ## Repository Structure
 
@@ -21,6 +21,13 @@ Daily AI and cybersecurity teaching briefings connecting breaking security devel
 
 | Date | Category | Briefing |
 | --- | --- | --- |
+| 2026-12-23 | Daily Briefing | [Protocol-Level DNSSEC Forgery Flaw (BIND/Unbound/PowerDNS/Knot), ServiceNow AI Platform KEV (CVE-2026-138442), Trellix HX Zero-Days, Voya Breach & Meta Muse Network](posts/2026-12-23-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-22 | Daily Briefing | [OpenAI GPT-6.2 Cyber (82.7% ExploitBench PLUS) & Anthropic Opus 5.6, Ivanti ITSM Cloud Halt (Storm-3429), Apple iOS Zero-Day (CVE-2026-145459), Hitachi CVSS 9.8 & White House AI Memo](posts/2026-12-22-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-21 | Daily Briefing | [5,000+ Fake AI Agent Skills Flood skills.sh (EtherHiding Infostealer), OpenAI EIM1 Off-Script Agents, Anthropic Pretraining Curbs, Guitar Center 4.4M Card Breach & AI Forensics](posts/2026-12-21-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-20 | Daily Briefing | [Google Gemini Titanium (100+ Zero-Days in 48h) & Open-Source AI Defense (Vigilo, AiSOC), 20-PR CI/CD Secret Theft, 1Password Fake-Interview Breach, SonicWall CVE-2026-152654 & Quest Diagnostics 2.45M Breach](posts/2026-12-20-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-19 | Daily Briefing | [CISA 10-CVE Mitel & Acronis KEV Surge, Deloitte 389,450-Employee Payroll Breach, Sector16 ICS/SCADA Sentencing, U.S. Megabanks AI Attack Wave & NIST SP 800-53 Overlays](posts/2026-12-19-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-18 | Daily Briefing | [Five Eyes Agentic AI Guidance (STPA-Sec), CISA KEV Additions (PingAM, Barracuda ESG, Anthropic-Found Drupal Flaw), Iranian ClickFix Backdoors & Four-Continent AI Cyber Surge](posts/2026-12-18-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-17 | Daily Briefing | [Record 22-CVE CISA KEV Surge, Cisco ASA/FTD CVSS 10.0 (CVE-2026-131524), FortiWeb Persistent Backdoors (CVE-2026-142383), DOJ Alert Breach, BEACON AI Firmware Audit & FBI Countershift](posts/2026-12-17-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-16 | Daily Briefing | [Oracle 797-Flaw CSPU & Oracle24Shell (CVE-2026-127507), CVSS 10.0 SAP NetWeaver SAML Forgery, CISA KEV VMware vCenter & OnlyOffice Zero-Days, U.S. Insurer Wave & AI Slopsquatting](posts/2026-12-16-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-15 | Daily Briefing | [Suspected AI Agent Exploits Citrix NetScaler, Tracebit Retro-Game AI Deception Traps, Europol Akira Takedown, Woolworths Twin Breaches & House AI Cyber Readiness](posts/2026-12-15-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-14 | Daily Briefing | [Vite AI-Credential Backdoor (CVE-2026-140097), PFN Developer Breach, UK Sanctions on FSB Centre 16, Mitel & ShadowWraith Threats & G20 AI Governance](posts/2026-12-14-daily-ai-cybersecurity-briefing.md) |
