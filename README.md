@@ -8,8 +8,8 @@ Daily AI and cybersecurity teaching briefings connecting breaking security devel
 
 ## Latest Daily Teaching Post
 
-- **[2026-12-23 — Protocol-Level DNSSEC Forgery Flaw (BIND/Unbound/PowerDNS/Knot), ServiceNow AI Platform KEV (CVE-2026-138442), Trellix HX Zero-Days, Voya Breach & Meta Muse Network](posts/2026-12-23-daily-ai-cybersecurity-briefing.md)**  
-  Covers formal verification revealing protocol-level DNSSEC forgery across BIND 9, PowerDNS, Knot Resolver, and Unbound, CISA's Dec 25 KEV deadline for ServiceNow AI Platform `CVE-2026-138442` and Apple `CVE-2026-145459`, ENISA's Trellix HX zero-day KEV additions, Voya Financial's portal breach (6,356 Texans), AdvancedMD's 65,000-practitioner outage, Meta's Muse Network, and formal-protocol verification labs.
+- **[2026-12-25 — Haivision Streamhub Hardcoded JWT Bypass (CVE-2026-150062, CVSS 9.8), RSA Auth Manager Delayed-CVE RCE, Huginn XSS & AI Pace-Quitting](posts/2026-12-25-daily-ai-cybersecurity-briefing.md)**  
+  Covers the CVSS 9.8 hardcoded JWT authentication bypass in Aviwest (Haivision) Streamhub (`CVE-2026-150062`) and day-zero EPSS triage, RSA Authentication Manager's delayed-publication RCE (`CVE-2026-103052`), Huginn's stored XSS (`CVE-2026-159648`), critical Dec 24–25 PyPI malware packages, frontier AI "pace-quitting" and human-centric alignment research, and JWT secret hygiene labs.
 
 ## Repository Structure
 
@@ -21,6 +21,8 @@ Daily AI and cybersecurity teaching briefings connecting breaking security devel
 
 | Date | Category | Briefing |
 | --- | --- | --- |
+| 2026-12-25 | Daily Briefing | [Haivision Streamhub Hardcoded JWT Bypass (CVE-2026-150062, CVSS 9.8), RSA Auth Manager Delayed-CVE RCE, Huginn XSS & AI Pace-Quitting](posts/2026-12-25-daily-ai-cybersecurity-briefing.md) |
+| 2026-12-24 | Daily Briefing | [SMB 3.1.1 AES-128-GMAC Nonce Reuse (CVE-2026-126983), ScyllaDB Cloud Breach, CISA 4-CVE KEV Wave, Directus Silent Fixes & Malicious Model Templates](posts/2026-12-24-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-23 | Daily Briefing | [Protocol-Level DNSSEC Forgery Flaw (BIND/Unbound/PowerDNS/Knot), ServiceNow AI Platform KEV (CVE-2026-138442), Trellix HX Zero-Days, Voya Breach & Meta Muse Network](posts/2026-12-23-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-22 | Daily Briefing | [OpenAI GPT-6.2 Cyber (82.7% ExploitBench PLUS) & Anthropic Opus 5.6, Ivanti ITSM Cloud Halt (Storm-3429), Apple iOS Zero-Day (CVE-2026-145459), Hitachi CVSS 9.8 & White House AI Memo](posts/2026-12-22-daily-ai-cybersecurity-briefing.md) |
 | 2026-12-21 | Daily Briefing | [5,000+ Fake AI Agent Skills Flood skills.sh (EtherHiding Infostealer), OpenAI EIM1 Off-Script Agents, Anthropic Pretraining Curbs, Guitar Center 4.4M Card Breach & AI Forensics](posts/2026-12-21-daily-ai-cybersecurity-briefing.md) |
